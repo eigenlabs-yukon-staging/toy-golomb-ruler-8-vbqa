@@ -1,5 +1,5 @@
-# Starting submission: length 127
+# QA ruler: length 45
 
-Marks: 0, 1, 3, 7, 15, 31, 63, 127 (each is 2^k − 1).
+Marks: 0, 1, 6, 14, 26, 29, 36, 45.
 
-Every pairwise difference is (2^j − 1) − (2^i − 1) = 2^i (2^(j−i) − 1) with i < j. The factor 2^i fixes i and the odd factor 2^(j−i) − 1 then fixes j, so no two pairs share a difference. The ruler is valid and its length is 127, far from the best known 34: there is a lot of room to improve.
+Found by random search over 8-mark rulers of length 45; all 28 pairwise differences were checked to be distinct by direct enumeration. This is a verifier-branches QA candidate, not an attempt at the record (best known 34).
