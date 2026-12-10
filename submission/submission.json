@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "title": "Starting submission: powers of two, length 127",
+  "title": "Optimal 8-mark Golomb ruler of length 34",
   "claims": [
-    "The marks 0, 1, 3, 7, 15, 31, 63, 127 form a Golomb ruler with 8 marks and length 127."
+    "The marks 0, 1, 4, 9, 15, 22, 32, 34 form a Golomb ruler with 8 marks and length 34."
   ],
   "experiments": [],
   "checks": [
@@ -12,12 +12,12 @@
         "marks": [
           0,
           1,
-          3,
-          7,
+          4,
+          9,
           15,
-          31,
-          63,
-          127
+          22,
+          32,
+          34
         ]
       }
     }
